@@ -17,7 +17,7 @@
 
 ## Sobre mim
 
-Formando em **Análise e Desenvolvimento de Sistemas**, apaixonado por criar soluções elegantes e eficazes. Foco em **algoritmos, estruturas de dados** e aplicações **full stack** intuitivas e impactantes.
+Sou apaixonado por entender como as coisas funcionam por baixo dos panos. Pratico algoritmos, estruturas de dados e desenvolvimento full stack em projetos pessoais, sempre buscando escrever código claro e fácil de manter.
 
 ## Tecnologias
 
@@ -29,8 +29,8 @@ Formando em **Análise e Desenvolvimento de Sistemas**, apaixonado por criar sol
 
 ## Foco atual
 
-- Aprimorando minhas habilidades em **C#** e **.NET**
-- Cada pixel conta: dados transformados em ações estratégicas, com foco em **UI/UX**
+- 📚 Estudando arquitetura de software e padrões de projeto com **C#** e .**NET**
+- 🧩 Praticando algoritmos e estruturas de dados para resolver problemas com mais eficiência
 
 ## Objetivo
 
